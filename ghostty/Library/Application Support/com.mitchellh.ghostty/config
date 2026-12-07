@@ -22,7 +22,7 @@ keybind = cmd+option+l=goto_split:right
 keybind = global:cmd+option+t=toggle_quick_terminal
 
 # Font
-font-family = CommitMono Nerd Font Mono
+font-family = Red Hat Mono
 font-size = 24
 font-thicken = true
 font-thicken-strength = 120
